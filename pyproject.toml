@@ -1,0 +1,39 @@
+[project]
+name = "kerbel"
+version = "0.1.0"
+description = "Terminal ASCII space visualizer and Earth-to-Moon mission playback"
+readme = "README.md"
+authors = [
+    { name = "martinabeleda", email = "martin.abeleda@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+kerbel = "kerbel.main:main"
+
+[build-system]
+requires = ["uv_build>=0.9.26,<0.10.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ruff>=0.15.18",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = [
+    "E",
+    "F",
+    "I",
+    "B",
+    "UP",
+]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
